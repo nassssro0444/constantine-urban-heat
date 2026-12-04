@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Downloads and regenerable files written by the pipeline
+data/raw/
+data/interim/*
+!data/interim/commune_mask.tif
+!data/interim/grid.json
+!data/interim/osm_named.geojson
+!data/interim/osm_places.geojson
+!data/interim/popdens.tif
+!data/interim/share65.tif
+!data/interim/landsat_scenes.csv
+
+# Outputs written when the analysis is rerun
+paper/
+results/hvi_grid.csv
+results/places_hvi.csv
+results/*log*.txt

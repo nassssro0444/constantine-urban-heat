@@ -1,0 +1,66 @@
+{
+ "osm_date": "2026-12-01",
+ "commune_osm_id": "r2245418",
+ "commune_area_km2": 182.74,
+ "commune_pixels": 203040,
+ "grid_pixels": 203040,
+ "excluded_pixels": 0,
+ "acquisitions_candidate": 167,
+ "acquisitions_kept": 134,
+ "scenes_kept": 198,
+ "first_date": "2015-06-04",
+ "last_date": "2025-08-27",
+ "landsat8_kept": 99,
+ "landsat9_kept": 35,
+ "nobs_min": 116,
+ "nobs_median": 134,
+ "nobs_max": 134,
+ "elev_min": 340.6905212402344,
+ "elev_max": 1204.1500244140625,
+ "elev_p05": 467.05603485107423,
+ "elev_p95": 1070.503039550781,
+ "casbah": {
+  "lon": 6.61286592001547,
+  "lat": 36.36780698206082,
+  "name": "Vieille ville",
+  "osm_id": "w459598038"
+ },
+ "buildings": {
+  "buildings_in_commune": 63391,
+  "by_height_method": {
+   "GHSL 100 m": 61827,
+   "levels x 3 m": 1358,
+   "default 6 m": 205,
+   "height tag": 1
+  },
+  "by_source": {
+   "OpenStreetMap": 20026,
+   "Open Buildings": 43365
+  },
+  "pct_default_height": 0.3,
+  "pct_height_tag": 0.0,
+  "pct_levels": 2.1,
+  "pct_ghsl": 97.5,
+  "pct_openbuildings": 68.4,
+  "footprint_area_km2": 11.172,
+  "median_height_m": 10.33,
+  "svf_commune_mean": 0.8612173199653625,
+  "hw_commune_p95": 0.7303418517112732,
+  "hw_commune_max": 2.321610927581787,
+  "street_cells": 481001
+ },
+ "n_sample": 6000,
+ "versions": {
+  "python": "3.13.7",
+  "rasterio": "1.5.2",
+  "gdal": "3.12.2",
+  "pyproj": "3.8.0",
+  "shapely": "2.2.0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "scikit-learn": "1.9.1"
+ },
+ "acquisitions_unreadable": [
+  "2022-06-23 path 194"
+ ]
+}

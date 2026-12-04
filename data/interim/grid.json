@@ -1,0 +1,12 @@
+{
+ "crs": "EPSG:32632",
+ "res": 30.0,
+ "xmin": 277935.0,
+ "ymax": 4036395.0,
+ "width": 740,
+ "height": 714,
+ "commune_id": "r2245418",
+ "commune_name": "Constantine \u2d47\u2d59\u2d3b\u2d5f\u2d49\u2d4f\u2d30 \u0642\u0633\u0646\u0637\u064a\u0646\u0629",
+ "commune_area_km2": 182.74,
+ "osm_date": "2026-12-01"
+}

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+type: software
+title: "Mapping urban heat patterns in Constantine, Algeria: code and data"
+version: "1.0.0"
+license: MIT
+authors:
+  - family-names: Boughouas
+    given-names: Samir
+    orcid: "https://orcid.org/0009-0005-6420-5739"
+    affiliation: "Salah Boubnider Constantine 3 University"
+  - family-names: Rached Kanouni
+    given-names: Malika
+    orcid: "https://orcid.org/0000-0002-8957-5710"
+    affiliation: "Larbi Ben M'hidi University, Oum El Bouaghi"
+  - family-names: Zouad
+    given-names: Sara
+    orcid: "https://orcid.org/0000-0001-5810-1988"
+    affiliation: "Larbi Ben M'hidi University, Oum El Bouaghi"
+  - family-names: Ayad
+    given-names: Nacereddine
+    orcid: "https://orcid.org/0009-0007-4682-6587"
+    affiliation: "Larbi Ben M'hidi University, Oum El Bouaghi"
+keywords:
+  - land surface temperature
+  - surface urban cool island
+  - 3D urban morphology
+  - sky view factor
+  - Random Forest
+  - Landsat
+  - Constantine
+  - Algeria

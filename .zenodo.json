@@ -1,0 +1,15 @@
+{
+  "title": "Mapping urban heat patterns in Constantine, Algeria: code and data",
+  "upload_type": "software",
+  "description": "<p>Code and data for the article <em>Mapping Urban Heat Patterns in Constantine, Algeria Using Remote Sensing, 3D Morphology, and Machine Learning</em> (Boughouas, Rached Kanouni, Zouad and Ayad).</p><p>The scripts rebuild every input from public data (Landsat 8/9 Collection 2 Level 2, NASADEM, OpenStreetMap, Google Open Buildings v3, GHS-BUILT-H R2023A, WorldPop 2020), assemble the 30 m pixel tables of the commune of Constantine (203,040 pixels), and compute every number, table and figure of the article: mean summer land surface temperature (2015-2025) across urban forms, and a Random Forest model with sky view factor and street height-to-width ratio evaluated by spatial block cross-validation against linear baselines and an ablation. The pixel tables and result files are included.</p><p>Code: MIT licence. Data tables and result files: Open Database License (ODbL) 1.0, as they contain values derived from OpenStreetMap (&copy; OpenStreetMap contributors).</p>",
+  "license": "MIT",
+  "creators": [
+    {"name": "Boughouas, Samir", "orcid": "0009-0005-6420-5739", "affiliation": "Salah Boubnider Constantine 3 University"},
+    {"name": "Rached Kanouni, Malika", "orcid": "0000-0002-8957-5710", "affiliation": "Larbi Ben M'hidi University, Oum El Bouaghi"},
+    {"name": "Zouad, Sara", "orcid": "0000-0001-5810-1988", "affiliation": "Larbi Ben M'hidi University, Oum El Bouaghi"},
+    {"name": "Ayad, Nacereddine", "orcid": "0009-0007-4682-6587", "affiliation": "Larbi Ben M'hidi University, Oum El Bouaghi"}
+  ],
+  "keywords": ["land surface temperature", "surface urban cool island", "3D urban morphology", "sky view factor", "Random Forest", "Landsat", "Constantine", "Algeria"],
+  "language": "eng",
+  "access_right": "open"
+}
