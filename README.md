@@ -4,6 +4,9 @@ Code and data for the article *Mapping Urban Heat Patterns in Constantine, Alger
 3D Morphology, and Machine Learning*, by Samir Boughouas, Malika Rached Kanouni, Sara Zouad and
 Nacereddine Ayad (submitted to *Urban Climate*).
 
+Archived on Zenodo: <https://doi.org/10.5281/zenodo.24848693> (this DOI covers all versions and always
+resolves to the latest one).
+
 The scripts rebuild every input of the article from public data (Landsat 8/9, NASADEM, OpenStreetMap,
 Google Open Buildings, GHSL and WorldPop), assemble the 30 m pixel tables, and compute every number, table and
 figure of the article. The pixel tables and the result files are included, so the model and the descriptive
