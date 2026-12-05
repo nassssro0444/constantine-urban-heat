@@ -1,4 +1,4 @@
-"""Step 3b. Terrain for the relief map (Figure 1b) over the whole map frame: the commune plus the summit of
+"""Step 3b. Terrain for the relief map (Figure 1a) over the whole map frame: the commune plus the summit of
 Djebel El Ouahch, which lies just outside it, with a 2 km margin. NASADEM, 30 m, bilinear (as in p03_dem.py).
 Used only for the figure.
 

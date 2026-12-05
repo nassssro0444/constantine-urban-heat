@@ -2,7 +2,7 @@
 
 Code and data for the article *Mapping Urban Heat Patterns in Constantine, Algeria Using Remote Sensing,
 3D Morphology, and Machine Learning*, by Samir Boughouas, Malika Rached Kanouni, Sara Zouad and
-Nacereddine Ayad (submitted to *Urban Climate*).
+Nacereddine Ayad (manuscript for *Urban Climate*).
 
 Archived on Zenodo: <https://doi.org/10.5281/zenodo.24848693> (this DOI covers all versions and always
 resolves to the latest one).
@@ -67,14 +67,14 @@ Three files must be downloaded by hand into `data/raw/`:
 - `data/raw/ghsl/GHS_BUILT_H_ANBH_E2018_GLOBE_R2023A_54009_100_V1_0_R5_C19.tif`: GHS-BUILT-H R2023A, average net
   building height 2018, tile R5_C19 (<https://ghsl.jrc.ec.europa.eu/download.php?ds=builtH>).
 
-Landsat and NASADEM are read from the Microsoft Planetary Computer, and WorldPop and Natural Earth are downloaded
-by the scripts. Then run, in this order:
+Landsat and NASADEM are read from the Microsoft Planetary Computer, and WorldPop is downloaded by the script.
+Then run, in this order:
 
 ```
 python analysis/pipeline/p01_osm.py          # OSM layers, study grid, commune mask
 python analysis/pipeline/p02_landsat.py      # mean summer LST and spectral indices (long: about 200 scenes)
 python analysis/pipeline/p03_dem.py          # elevation, slope, 5 m terrain
-python analysis/pipeline/p03b_relief.py      # terrain for the relief map (Figure 1b only)
+python analysis/pipeline/p03b_relief.py      # terrain for the relief map (Figure 1a only)
 python analysis/pipeline/p04a_buildings.py   # building footprints and heights
 python analysis/pipeline/p04_morphology.py   # sky view factor and H/W
 python analysis/pipeline/p05_population.py   # WorldPop population
@@ -104,8 +104,14 @@ article and are not included here.
   because the commune boundary, the old city, the street widths, SVF and H/W are derived from OpenStreetMap
   (© OpenStreetMap contributors).
 - Sources: Landsat 8/9 courtesy of the U.S. Geological Survey; NASADEM (NASA JPL); Google Open Buildings v3
-  (CC BY 4.0 / ODbL); GHS-BUILT-H R2023A (European Commission, Joint Research Centre); WorldPop 2020 (CC BY 4.0);
-  Natural Earth (public domain).
+  (CC BY 4.0 / ODbL); GHS-BUILT-H R2023A (European Commission, Joint Research Centre); WorldPop 2020 (CC BY 4.0).
+
+## Versions
+
+- 1.0.1: Figure 1 no longer has the location map of Algeria (the journal accepts only maps of the study area), so
+  it shows (a) relief and (b) mean summer LST; the map rasters are saved at 300 dpi and the fonts are embedded
+  as TrueType (`p07_maps.py`). No number, table or other figure changed.
+- 1.0.0: first release.
 
 ## Citation
 

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or data, please cite the article and this archive."
 type: software
 title: "Mapping urban heat patterns in Constantine, Algeria: code and data"
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 authors:
   - family-names: Boughouas
