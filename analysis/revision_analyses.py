@@ -1,4 +1,4 @@
-"""Revision analyses for the Constantine heat-vulnerability paper.
+"""Analyses for the Constantine land surface temperature paper.
 
 Produces every number marked \\pending{...} in paper/numbers.tex, plus three figures,
 from two tables exported from the authors' GIS / Earth Engine workflow.
@@ -23,6 +23,9 @@ OUTPUTS
 USAGE
   python analysis/revision_analyses.py --sample data/sample.csv --grid data/grid.csv
   (add --n-jobs 4 or more to use more CPU cores; --quick for a fast test of the pipeline)
+  python analysis/revision_analyses.py --sample data/sample.csv --pdp-only
+  recomputes only the partial dependence of the stored final model (about one minute) and changes nothing else
+  in results/revision_results.json.
   The nested tuning fits about 1,200 forests of 500 trees: expect tens of minutes to a few hours,
   depending on the computer.
 
@@ -188,10 +191,14 @@ def fit_full(df, args):
 
 
 def pdp_summary(rf, df):
-    out, curves = {}, {}
+    """Partial dependence: one predictor is set to each value of a grid for all sampled pixels, the others keep their
+    own values, and the predictions are averaged. This is method="brute" in scikit-learn; its default for forests is
+    another method ("recursion"), which weights the branches of the trees by the training pixels; the two differ when
+    predictors are correlated, as here."""
+    out, curves = {"method": "brute"}, {}
     for v in PDP_VARS:
         res = partial_dependence(rf, df[PREDICTORS], [v], percentiles=(0.05, 0.95),
-                                 grid_resolution=50, kind="average")
+                                 grid_resolution=50, kind="average", method="brute")
         grid = np.asarray(res["grid_values"][0])
         avg = np.asarray(res["average"][0])
         curves[v] = (grid, avg)
@@ -219,6 +226,24 @@ def pdp_summary(rf, df):
     out["shape"] = shape
     out["curves"] = {v: {"x": g.tolist(), "pdp": a.tolist()} for v, (g, a) in curves.items()}
     return out, curves
+
+
+def pdp_only(df, args, path):
+    """Refit the final model with its stored hyperparameters, check that it is the same model, and replace the partial
+    dependence in the result file. Everything else in the file stays as it is."""
+    res = json.loads(path.read_text(encoding="utf-8"))
+    if res["settings"]["quick"] or res["n_sample"] != len(df):
+        raise SystemExit("the result file was made with other settings or pixels")
+    rf = make_rf(args, res["final_model"], len(PREDICTORS)).fit(df[PREDICTORS], df["LST"])
+    imp = rf.feature_importances_ / rf.feature_importances_.max()
+    if not np.allclose(imp, [res["impurity"][v] for v in PREDICTORS], rtol=0, atol=1e-9):
+        raise SystemExit("the refitted forest is not the stored final model")
+    old = res["pdp"]["shape"]
+    res["pdp"], _ = pdp_summary(rf, df)
+    path.write_text(json.dumps(res, indent=1), encoding="utf-8")
+    for v, s in res["pdp"]["shape"].items():
+        print(f"{v:7s} change {old[v]['change']:+.3f} -> {s['change']:+.3f}   steepest at {old[v]['x_steep']:.3f} -> "
+              f"{s['x_steep']:.3f}   90% reached at {old[v]['x_90']:.3f} -> {s['x_90']:.3f}")
 
 
 def hvi_components(grid, e_lst, w_s=None, w_c=None):
@@ -479,6 +504,8 @@ def main():
     ap.add_argument("--n-jobs", type=int, default=2)
     ap.add_argument("--quick", action="store_true",
                     help="100 trees, 2 grid points and 50 weight sets: a test of the pipeline, not for the paper")
+    ap.add_argument("--pdp-only", action="store_true",
+                    help="recompute only the partial dependence of the stored final model")
     args = ap.parse_args()
     root = Path(args.root)
 
@@ -487,6 +514,9 @@ def main():
     if missing:
         raise SystemExit(f"sample.csv lacks columns: {missing}")
     df = df.dropna(subset=["LST"] + PREDICTORS).reset_index(drop=True)
+    if args.pdp_only:
+        pdp_only(df, args, root / "results" / "revision_results.json")
+        return
     blocks_made = "block" not in df.columns
     if blocks_made:
         df["block"] = KMeans(5, n_init=10, random_state=SEED).fit_predict(df[["x", "y"]]) + 1

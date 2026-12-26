@@ -1,0 +1,112 @@
+{
+ "source": "https://doi.org/10.5281/zenodo.22281441",
+ "all": {
+  "cities": 1480,
+  "rises": 1107,
+  "falls": 373,
+  "median_deg_c_per_10_pct": 0.0443
+ },
+ "region": {
+  "cities": 15,
+  "rises": 0,
+  "falls": 15,
+  "median_deg_c_per_10_pct": -0.0684
+ },
+ "by_country": {
+  "Algeria": {
+   "cities": 3,
+   "rises": 0,
+   "falls": 3,
+   "median_deg_c_per_10_pct": -0.0442
+  },
+  "Morocco": {
+   "cities": 4,
+   "rises": 0,
+   "falls": 4,
+   "median_deg_c_per_10_pct": -0.0467
+  },
+  "Tunisia": {
+   "cities": 3,
+   "rises": 0,
+   "falls": 3,
+   "median_deg_c_per_10_pct": -0.0718
+  },
+  "Libya": {
+   "cities": 5,
+   "rises": 0,
+   "falls": 5,
+   "median_deg_c_per_10_pct": -0.0843
+  }
+ },
+ "by_climate": {
+  "Cold arid": {
+   "cities": 182,
+   "rises": 97,
+   "falls": 85,
+   "median_deg_c_per_10_pct": 0.0037
+  },
+  "Continental/Boreal/Polar": {
+   "cities": 285,
+   "rises": 262,
+   "falls": 23,
+   "median_deg_c_per_10_pct": 0.0717
+  },
+  "Hot arid": {
+   "cities": 149,
+   "rises": 44,
+   "falls": 105,
+   "median_deg_c_per_10_pct": -0.0263
+  },
+  "Humid subtropical": {
+   "cities": 451,
+   "rises": 399,
+   "falls": 52,
+   "median_deg_c_per_10_pct": 0.0686
+  },
+  "Mediterranean": {
+   "cities": 95,
+   "rises": 53,
+   "falls": 42,
+   "median_deg_c_per_10_pct": 0.0081
+  },
+  "Oceanic/Highland": {
+   "cities": 110,
+   "rises": 90,
+   "falls": 20,
+   "median_deg_c_per_10_pct": 0.0574
+  },
+  "Savanna": {
+   "cities": 108,
+   "rises": 71,
+   "falls": 37,
+   "median_deg_c_per_10_pct": 0.0114
+  },
+  "Tropical wet": {
+   "cities": 100,
+   "rises": 91,
+   "falls": 9,
+   "median_deg_c_per_10_pct": 0.0695
+  }
+ },
+ "algerian_cities": [
+  {
+   "population": 3185148,
+   "mean_altitude_m": 90,
+   "deg_c_per_10_pct": -0.0442
+  },
+  {
+   "population": 1089023,
+   "mean_altitude_m": 130,
+   "deg_c_per_10_pct": -0.0985
+  },
+  {
+   "population": 571017,
+   "mean_altitude_m": 43,
+   "deg_c_per_10_pct": -0.0402
+  }
+ ],
+ "altitude_of_the_commune_min_mean_m": [
+  341,
+  703
+ ]
+}

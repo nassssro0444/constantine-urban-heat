@@ -14,7 +14,8 @@ W = mean street width, estimated on the street centre lines (OpenStreetMap, brid
 the distance to the nearest building footprint, capped at 100 m. Windows without a street use the same estimate
 over all ground cells. Windows without buildings have H/W = 0.
 
-Writes data/interim/svf.tif, hw.tif, bld_frac.tif and buildings_summary.json.
+Writes data/interim/svf.tif, hw.tif, bld_frac.tif and buildings_summary.json, and the parts of H/W: bld_height.tif (H, m),
+street_width.tif (W, m) and street_cells.tif (number of 5 m street cells in the window; 0: W comes from the ground cells).
 """
 from __future__ import annotations
 
@@ -136,6 +137,9 @@ def main():
     write_tif(INTERIM / "svf.tif", svf, tr)
     write_tif(INTERIM / "hw.tif", hw, tr)
     write_tif(INTERIM / "bld_frac.tif", bfrac, tr)
+    write_tif(INTERIM / "bld_height.tif", np.where(NH >= 1, Hm, np.nan), tr)
+    write_tif(INTERIM / "street_width.tif", Wm, tr)
+    write_tif(INTERIM / "street_cells.tif", NW, tr)
     m = commune_mask()
     summary.update({"svf_commune_mean": float(np.nanmean(svf[m])), "hw_commune_p95": float(np.nanpercentile(hw[m], 95)),
                     "hw_commune_max": float(np.nanmax(hw[m])), "street_cells": int(smask.sum())})

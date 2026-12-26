@@ -1,0 +1,17 @@
+{
+ "open_pixels": 119647,
+ "open_with_street_pct": 5.963375596546508,
+ "open_near_airfield_pct": 3.2370222404239137,
+ "open_street_or_airfield_pct": 8.884468478106431,
+ "lst": {
+  "open": 46.72054586408351,
+  "open_with_street": 45.74928535388928,
+  "open_near_airfield": 48.476880712625864,
+  "open_without_street_or_airfield": 46.727515222396505,
+  "built": 45.08231004893892,
+  "dense": 42.901777897105454
+ },
+ "hottest_tenth_street_or_airfield_pct": 8.981299212598424,
+ "airfields": 1,
+ "radius_m": 1500.0
+}

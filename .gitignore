@@ -13,6 +13,13 @@ data/interim/*
 !data/interim/popdens.tif
 !data/interim/share65.tif
 !data/interim/landsat_scenes.csv
+!data/interim/bld_frac.tif
+!data/interim/bld_height.tif
+!data/interim/street_width.tif
+!data/interim/street_cells.tif
+!data/interim/elev.tif
+!data/interim/osm_streets.geojson
+!data/interim/algeria_outline.geojson
 
 # Outputs written when the analysis is rerun
 paper/

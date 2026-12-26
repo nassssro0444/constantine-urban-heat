@@ -1,11 +1,11 @@
 """Step 7. Figures 1 and 2 (maps), drawn from the pipeline rasters.
 
 Figure 1: (a) relief (NASADEM) with rivers, the old city and Djebel El Ouahch; (b) mean summer LST (2015-2025),
-          colours centred on the commune mean. No location map of Algeria: Elsevier's policy on jurisdictional
-          claims asks that maps show only the area studied (Urban Climate Guide for Authors, December 2026).
+          colours centred on the commune mean. The printed version, with an inset that places the city in Algeria,
+          is drawn by ../figures_print.py.
 Figure 2: (a) NDVI, (b) NDBI, (c) H/W, (d) sky view factor, each with the commune boundary, the old city and rivers.
 All panels: WGS 84 / UTM zone 32N, coordinates in km, one boundary (the commune of OpenStreetMap).
-Rasters are embedded at 300 dpi (Elsevier's minimum for images) and fonts as TrueType.
+Rasters are embedded at 300 dpi and fonts as TrueType.
 """
 from __future__ import annotations
 
@@ -24,7 +24,7 @@ from shapely.ops import transform as shp_transform
 from common import CRS, INTERIM, RES, ROOT, commune_mask, grid, read_tif
 
 FIGDIR = ROOT / "paper" / "figures" / "generated"
-DPI = 300  # resolution of the rasters inside the PDF figures (Elsevier: at least 300 dpi)
+DPI = 300  # resolution of the rasters inside the PDF figures
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
                      "xtick.labelsize": 7, "ytick.labelsize": 7, "pdf.fonttype": 42})
 

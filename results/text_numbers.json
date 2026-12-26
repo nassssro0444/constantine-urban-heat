@@ -1,0 +1,307 @@
+{
+ "ndbi_mean_by_form": {
+  "dense": 0.05091129180730285,
+  "built": 0.04660304825860821,
+  "vegetated": -0.06031066659369526,
+  "open": 0.08286885337701738,
+  "old_city": 0.09588340336134454
+ },
+ "albedo_mean_by_form": {
+  "built": 0.21817248447341275,
+  "dense": 0.22830909276874295,
+  "open": 0.20616746596237265,
+  "vegetated": 0.15800625547285463
+ },
+ "highest_tenth_ndbi_open_pct": 81.84807144960251,
+ "highest_tenth_ndbi_buildings_pct": 18.151928550397486,
+ "ndvi_slope_by_block": [
+  -6.9265111962800265,
+  -9.819915302280073,
+  -15.075747022478293,
+  -16.175917898355355,
+  -5.426613119705913
+ ],
+ "residual_nearest_neighbour_r": 0.7734721918041335,
+ "svf_steep": 0.81,
+ "svf_above_steep_pct_by_form": {
+  "built": 67.25920073737574,
+  "dense": 4.060550271044288,
+  "open": 99.26533887184802,
+  "vegetated": 98.4402364273205
+ },
+ "threshold_pairs": 9,
+ "pairs_vegetation_coolest": 7,
+ "pairs_vegetation_below_built": 9,
+ "pairs_dense_below_vegetation": [
+  [
+   0.5,
+   0.3,
+   0.4105142162423405
+  ],
+  [
+   0.7,
+   0.3,
+   0.7669735237750075
+  ]
+ ],
+ "elevation_mean_by_form": {
+  "built": 634.643748765554,
+  "dense": 617.4126214585251,
+  "open": 712.553263349687,
+  "vegetated": 906.2668399737303
+ },
+ "elevation_min_max_m": [
+  340.7,
+  1204.2
+ ],
+ "sample_block_sizes": [
+  1174,
+  1326,
+  1512,
+  794,
+  1194
+ ],
+ "vegetation_above_900m_pct": 65.94789842381786,
+ "lst_by_elevation_band": [
+  {
+   "from_m": 300,
+   "pixels": {
+    "built": 1337,
+    "open": 706,
+    "vegetated": 695,
+    "dense": 13
+   },
+   "built": 42.07804263275991,
+   "open": 46.37799716713881,
+   "vegetated": 40.84678417266187
+  },
+  {
+   "from_m": 400,
+   "pixels": {
+    "open": 7028,
+    "built": 3864,
+    "dense": 1764,
+    "vegetated": 431
+   },
+   "open": 48.43320190665908,
+   "built": 44.580991718426496,
+   "dense": 43.2051626984127,
+   "vegetated": 41.43923201856149
+  },
+  {
+   "from_m": 500,
+   "pixels": {
+    "open": 21412,
+    "built": 16061,
+    "dense": 6370,
+    "vegetated": 1116
+   },
+   "open": 47.334924901924154,
+   "built": 45.250181433285604,
+   "dense": 43.49559529042386,
+   "vegetated": 42.53278315412186
+  },
+  {
+   "from_m": 600,
+   "pixels": {
+    "open": 38067,
+    "built": 13326,
+    "dense": 8080,
+    "vegetated": 1613
+   },
+   "open": 47.48659016996349,
+   "built": 45.48818407624193,
+   "dense": 42.517277722772285,
+   "vegetated": 42.8189175449473
+  },
+  {
+   "from_m": 700,
+   "pixels": {
+    "open": 24956,
+    "built": 6662,
+    "dense": 2728,
+    "vegetated": 861
+   },
+   "open": 47.07819189774003,
+   "built": 45.58461438006604,
+   "dense": 42.635182917888564,
+   "vegetated": 42.77293844367015
+  },
+  {
+   "from_m": 800,
+   "pixels": {
+    "open": 9644,
+    "built": 1978,
+    "vegetated": 1504,
+    "dense": 599
+   },
+   "open": 45.520818125259225,
+   "built": 44.09532103134479,
+   "vegetated": 42.99967686170213,
+   "dense": 42.090834724540905
+  },
+  {
+   "from_m": 900,
+   "pixels": {
+    "open": 6924,
+    "vegetated": 4063,
+    "built": 781
+   },
+   "open": 43.99550982091277,
+   "vegetated": 41.75069283780458,
+   "built": 43.91972599231754
+  },
+  {
+   "from_m": 1000,
+   "pixels": {
+    "open": 7916,
+    "vegetated": 4953,
+    "built": 804
+   },
+   "open": 44.08675997978777,
+   "vegetated": 41.81414173228347,
+   "built": 43.716044776119396
+  },
+  {
+   "from_m": 1100,
+   "pixels": {
+    "vegetated": 3036,
+    "open": 2994,
+    "built": 744
+   },
+   "vegetated": 40.450664361001316,
+   "open": 42.79641716766867,
+   "built": 43.047212365591406
+  },
+  {
+   "from_m": 1200,
+   "pixels": {
+    "built": 10
+   }
+  }
+ ],
+ "bands_open_built_dense_in_order": 5,
+ "bands_with_all_three": 5,
+ "band_min_pixels": 50,
+ "built_up_minus_open": -2.2929881330904323,
+ "built_up_minus_vegetated": 2.624358081255778,
+ "built_up_minus_unbuilt": -1.6415206048417232,
+ "less_dense_minus_open": -1.63823581514459,
+ "buildings_cover_km2": 10.695550056874193,
+ "cover_mean_pct_by_form": {
+  "built": 11.307877483387815,
+  "dense": 34.42303503673964,
+  "open": 2.2618316592427677e-15,
+  "vegetated": 1.2158001384535056e-15
+ },
+ "less_dense_cover_below_10_pct": 58.05736607632716,
+ "lst_less_dense_cover_10_or_more": 44.62015644621181,
+ "dense_around_old_city": {
+  "within_m": 1000,
+  "pixels": 830,
+  "lst": 41.50187590361446,
+  "hw": 0.9583065060240964,
+  "old_city_lst": 42.470302521008406,
+  "old_city_hw": 1.1052972689075629
+ },
+ "built_up_without_street_pct": 25.919442269006925,
+ "all_pixels_pct": {
+  "with_buildings": 32.07299054373522,
+  "southeast_to_west": 61.34407013396375,
+  "northeast_and_east": 33.54265169424744
+ },
+ "slopes": {
+  "steeper_than_deg": 5,
+  "share_of_pixels_pct": 74.2119779353822,
+  "sun_azimuth_mean": 124.42414596313434,
+  "lst_facing_east_to_south": 46.35324518149695,
+  "lst_facing_west_to_north": 44.33213490865332,
+  "ndvi_facing_east_to_south": 0.26465644876325084,
+  "ndvi_facing_west_to_north": 0.28419926047478394,
+  "residual_r_with_exposure": -0.42817891987163503,
+  "fifths_open_built_dense_in_order": 5
+ },
+ "block_area_km2": [
+  35.8848,
+  38.6262,
+  46.6515,
+  24.867,
+  36.7065
+ ],
+ "nearest_neighbour_median_m": 84.8528137423857,
+ "residual_r_by_distance_m": {
+  "300-500": 0.4415959814579556,
+  "2000-3000": 0.08146422097534342
+ },
+ "ndvi_line": {
+  "r2_own_line": [
+   0.03412153576403426,
+   0.13727914364855595,
+   0.24724478514773654,
+   0.36838565940878487,
+   0.02211008619884837
+  ],
+  "r2_held_out": [
+   -0.0777833950067841,
+   -0.06892427031586768,
+   0.16987312450042047,
+   0.030445605981063606,
+   -0.054553538530413004
+  ],
+  "level_error": [
+   0.6101988494121612,
+   -0.9814081213458056,
+   0.8296142132188784,
+   -1.1673186251300034,
+   0.03192346289204138
+  ]
+ },
+ "lst_albedo": {
+  "r": 0.4072035470587891,
+  "r_albedo_ndvi": -0.7373221812413555,
+  "sampled_pixels": 6000,
+  "r_with_ndvi_held_constant": 0.050222070269005666
+ },
+ "built_minus_open_above_900m": [
+  -0.07578382859523458,
+  -0.3707152036683752,
+  0.2507951979227343
+ ],
+ "ndvi_mean_above_800m": 0.3570308037269244,
+ "ndvi_mean_up_to_800m": 0.2330958454272329,
+ "lst_ndvi_r_open": -0.6158741870182747,
+ "predictor_correlations_sample": {
+  "NDVI-ISA": -0.9688634282690327,
+  "NDVI-NDBI": -0.7616647306941444,
+  "ISA-NDBI": 0.813694275741895,
+  "HW-SVF": -0.8863254680768856,
+  "NDBI-HW": -0.06575747825757208,
+  "NDBI-SVF": 0.09554636074262296
+ },
+ "curves": {
+  "NDVI": {
+   "steep": 0.32209600000000005,
+   "share_of_change_above_steep_pct": 70.1800132271007
+  },
+  "NDBI": {
+   "steep": 0.07194685714285715,
+   "share_of_change_above_steep_pct": 53.57104319640092
+  },
+  "HW": {
+   "steep": 0.07372816326530614,
+   "share_of_change_above_steep_pct": 77.19519484599692
+  },
+  "SVF": {
+   "steep": 0.8135372244897959,
+   "share_of_change_above_steep_pct": 41.32791521003405
+  },
+  "ELEV": {
+   "steep": 802.132693877551,
+   "share_of_change_above_steep_pct": 57.228344534923345
+  },
+  "ALBEDO": {
+   "steep": 0.17762448979591838,
+   "share_of_change_above_steep_pct": 58.7824452494764
+  }
+ }
+}
